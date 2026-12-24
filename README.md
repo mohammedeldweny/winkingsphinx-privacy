@@ -7,5 +7,6 @@ Static pages served by GitHub Pages (branch `main`, folder `/`).
 - Bumblebay: `/bumblebay.html` (linked from the app) and `/bumblebay/`, English and Arabic on one page
 - Puzzle Bazaar: `/puzzle-bazaar.html` (linked from the app) and `/puzzle-bazaar/`, English and Arabic on one page
 - Who's Faking?: `/whos-faking.html` (linked from the app) and `/whos-faking/`, English and Arabic on one page
+- Meshwar: `/meshwar.html` (linked from the stores) and `/meshwar/`, English and Arabic on one page
 
 Add a folder per game/app.
