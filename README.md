@@ -6,5 +6,6 @@ Static pages served by GitHub Pages (branch `main`, folder `/`).
 - Itqan: `/itqan/` (English), `/itqan/ar.html` (Arabic)
 - Bumblebay: `/bumblebay.html` (linked from the app) and `/bumblebay/`, English and Arabic on one page
 - Puzzle Bazaar: `/puzzle-bazaar.html` (linked from the app) and `/puzzle-bazaar/`, English and Arabic on one page
+- Who's Faking?: `/whos-faking.html` (linked from the app) and `/whos-faking/`, English and Arabic on one page
 
 Add a folder per game/app.
