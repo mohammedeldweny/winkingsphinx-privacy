@@ -1,0 +1,137 @@
+{
+ "version": 1,
+ "_help": "Itqan remote settings. Edit, then redeploy on Cloudflare Pages. The app only reads these keys; anything else is ignored.",
+ "paypal": {
+  "enabled": false,
+  "url": "https://www.paypal.com/donate/?hosted_button_id=REPLACE_ME",
+  "platforms": [
+   "ios"
+  ],
+  "countries": [
+   "US"
+  ]
+ },
+ "announcement": {
+  "enabled": false,
+  "en": "Ramadan Mubarak from the Itqan team.",
+  "ar": "رمضان مبارك من فريق إتقان."
+ },
+ "hiddenReciters": [],
+ "minBuild": 1,
+ "hijriCorrections": {},
+ "_hijriHelp": "Month-start corrections when the announced start (moon sighting) differs from the Umm al-Qura calculation. Key \"<hijri year>-<month>\", value days (-2..2). Example: {\"1448-9\": 1} = Ramadan 1448 starts one day later than calculated. Each month is set on its own.",
+ "zakatFitr": {
+  "updated": "2026-12-28",
+  "countries": {
+   "Egypt": {
+    "level": "official",
+    "amount": 35,
+    "currency": "EGP",
+    "minimum": true,
+    "year": "1447 / 2026",
+    "body": {
+     "ar": "دار الإفتاء المصرية",
+     "en": "Dar al-Ifta of Egypt"
+    },
+    "url": "https://www.dar-alifta.org/ar/articles/details/11042"
+   },
+   "UAE": {
+    "level": "official",
+    "amount": 25,
+    "currency": "AED",
+    "year": "1447 / 2026",
+    "body": {
+     "ar": "مجلس الإمارات للإفتاء الشرعي",
+     "en": "UAE Council for Fatwa"
+    },
+    "url": "https://gulfnews.com/uae/uae-fatwa-council-sets-ramadan-2026-zakat-al-fitr-and-fidyah-values-1.500436380"
+   },
+   "Jordan": {
+    "level": "official",
+    "amount": 1.8,
+    "currency": "JOD",
+    "year": "1447 / 2026",
+    "body": {
+     "ar": "مجلس الإفتاء والبحوث والدراسات الإسلامية، قرار ٣٣١",
+     "en": "Jordan's Ifta Council, decision 331"
+    },
+    "url": "https://www.ammonnews.net/article/981657"
+   },
+   "Morocco": {
+    "level": "official",
+    "amount": 25,
+    "currency": "MAD",
+    "year": "1447 / 2026",
+    "body": {
+     "ar": "المجلس العلمي الأعلى",
+     "en": "Supreme Scientific Council of Morocco"
+    },
+    "url": "https://febrayer.com/1138562.html"
+   },
+   "Algeria": {
+    "level": "official",
+    "amount": 170,
+    "currency": "DZD",
+    "year": "1447 / 2026",
+    "body": {
+     "ar": "وزارة الشؤون الدينية والأوقاف",
+     "en": "Ministry of Religious Affairs and Endowments"
+    },
+    "url": "https://news.radioalgerie.dz/en/node/80955"
+   },
+   "Turkiye": {
+    "level": "official",
+    "amount": 240,
+    "currency": "TRY",
+    "year": "2026",
+    "body": {
+     "ar": "رئاسة الشؤون الدينية التركية (ديانت)",
+     "en": "Diyanet, High Board of Religious Affairs"
+    },
+    "url": "https://www.ntv.com.tr/turkiye/galeri-fitre-ne-kadar-oldu-diyanet-2026-yili-fitre-bedelini-acikladi-1707245"
+   },
+   "Pakistan": {
+    "level": "official",
+    "amount": 300,
+    "currency": "PKR",
+    "minimum": true,
+    "staple": "wheatFlour",
+    "year": "2026",
+    "body": {
+     "ar": "مجلس الفكر الإسلامي",
+     "en": "Council of Islamic Ideology"
+    },
+    "url": "https://www.dawn.com/news/1972176/rates-for-fitrana-and-fidya-i-saum-announced"
+   },
+   "USA": {
+    "level": "official",
+    "amount": 10,
+    "currency": "USD",
+    "year": "2026",
+    "body": {
+     "ar": "المجمع الفقهي لأمريكا الشمالية",
+     "en": "Fiqh Council of North America"
+    },
+    "url": "https://fiqhcouncil.org/fidyah-and-zakat-al-fitr/"
+   },
+   "Qatar": {
+    "level": "official",
+    "amount": 15,
+    "currency": "QAR",
+    "year": "1446 / 2025",
+    "body": {
+     "ar": "وزارة الأوقاف والشؤون الإسلامية",
+     "en": "Ministry of Awqaf and Islamic Affairs"
+    },
+    "url": "https://thepeninsulaqatar.com/article/19/03/2025/awqaf-ministry-announces-value-for-ramadans-zakat-al-fitr"
+   },
+   "Saudi Arabia": {
+    "level": "food",
+    "body": {
+     "ar": "اللجنة الدائمة للبحوث العلمية والإفتاء",
+     "en": "Permanent Committee for Scholarly Research and Fatwa"
+    }
+   }
+  }
+ }
+}
