@@ -21,9 +21,9 @@
  "hijriCorrections": {},
  "_hijriHelp": "Month-start corrections when the announced start (moon sighting) differs from the Umm al-Qura calculation. Key \"<hijri year>-<month>\", value days (-2..2). Example: {\"1448-9\": 1} = Ramadan 1448 starts one day later than calculated. Each month is set on its own.",
  "zakatFitr": {
-  "updated": "2026-12-28",
+  "updated": "2026-12-28T23",
   "countries": {
-   "Egypt": {
+   "EG": {
     "level": "official",
     "amount": 35,
     "currency": "EGP",
@@ -35,7 +35,7 @@
     },
     "url": "https://www.dar-alifta.org/ar/articles/details/11042"
    },
-   "UAE": {
+   "AE": {
     "level": "official",
     "amount": 25,
     "currency": "AED",
@@ -46,7 +46,7 @@
     },
     "url": "https://gulfnews.com/uae/uae-fatwa-council-sets-ramadan-2026-zakat-al-fitr-and-fidyah-values-1.500436380"
    },
-   "Jordan": {
+   "JO": {
     "level": "official",
     "amount": 1.8,
     "currency": "JOD",
@@ -57,7 +57,7 @@
     },
     "url": "https://www.ammonnews.net/article/981657"
    },
-   "Morocco": {
+   "MA": {
     "level": "official",
     "amount": 25,
     "currency": "MAD",
@@ -68,7 +68,7 @@
     },
     "url": "https://febrayer.com/1138562.html"
    },
-   "Algeria": {
+   "DZ": {
     "level": "official",
     "amount": 170,
     "currency": "DZD",
@@ -79,7 +79,7 @@
     },
     "url": "https://news.radioalgerie.dz/en/node/80955"
    },
-   "Turkiye": {
+   "TR": {
     "level": "official",
     "amount": 240,
     "currency": "TRY",
@@ -90,7 +90,7 @@
     },
     "url": "https://www.ntv.com.tr/turkiye/galeri-fitre-ne-kadar-oldu-diyanet-2026-yili-fitre-bedelini-acikladi-1707245"
    },
-   "Pakistan": {
+   "PK": {
     "level": "official",
     "amount": 300,
     "currency": "PKR",
@@ -103,7 +103,7 @@
     },
     "url": "https://www.dawn.com/news/1972176/rates-for-fitrana-and-fidya-i-saum-announced"
    },
-   "USA": {
+   "US": {
     "level": "official",
     "amount": 10,
     "currency": "USD",
@@ -114,7 +114,7 @@
     },
     "url": "https://fiqhcouncil.org/fidyah-and-zakat-al-fitr/"
    },
-   "Qatar": {
+   "QA": {
     "level": "official",
     "amount": 15,
     "currency": "QAR",
@@ -125,12 +125,206 @@
     },
     "url": "https://thepeninsulaqatar.com/article/19/03/2025/awqaf-ministry-announces-value-for-ramadans-zakat-al-fitr"
    },
-   "Saudi Arabia": {
+   "SA": {
     "level": "food",
     "body": {
      "ar": "اللجنة الدائمة للبحوث العلمية والإفتاء",
      "en": "Permanent Committee for Scholarly Research and Fatwa"
     }
+   },
+   "KW": {
+    "level": "official",
+    "amount": 1,
+    "currency": "KWD",
+    "year": "1444 / 2023",
+    "body": {
+     "ar": "الهيئة الشرعية في بيت الزكاة",
+     "en": "Kuwait Zakat House Sharia Board"
+    },
+    "url": "https://www.zakathouse.org.kw/zakathouse_Detail.aspx?id=19306"
+   },
+   "IQ": {
+    "level": "official",
+    "amount": 3000,
+    "currency": "IQD",
+    "year": "1447 / 2026",
+    "body": {
+     "ar": "المجمع الفقهي العراقي – ديوان الوقف السني",
+     "en": "Iraqi Fiqh Council, Sunni Endowment"
+    },
+    "url": "https://www.mawazin.net/Details.aspx?jimare=273565",
+    "minimum": true
+   },
+   "PS": {
+    "level": "official",
+    "amount": 10,
+    "currency": "ILS",
+    "year": "1447 / 2026",
+    "body": {
+     "ar": "مجلس الإفتاء الأعلى في فلسطين",
+     "en": "Supreme Fatwa Council of Palestine"
+    },
+    "url": "https://www.raya.ps/news/1211766.html",
+    "minimum": true
+   },
+   "LY": {
+    "level": "official",
+    "amount": 9,
+    "currency": "LYD",
+    "year": "1447 / 2026",
+    "body": {
+     "ar": "دار الإفتاء الليبية",
+     "en": "Libyan Dar al-Ifta"
+    },
+    "url": "https://alwasat.ly/news/libya/511101"
+   },
+   "TN": {
+    "level": "official",
+    "amount": 2,
+    "currency": "TND",
+    "year": "1447 / 2026",
+    "body": {
+     "ar": "مفتي الجمهورية التونسية",
+     "en": "Grand Mufti of Tunisia"
+    },
+    "url": "https://www.assabahnews.tn/ar/الاخبار/وطنية/142076"
+   },
+   "SD": {
+    "level": "official",
+    "amount": 6000,
+    "currency": "SDG",
+    "year": "1447 / 2026",
+    "body": {
+     "ar": "مجمع الفقه الإسلامي السوداني",
+     "en": "Sudanese Islamic Fiqh Academy"
+    },
+    "url": "https://mujaz.alahdath.news/105874"
+   },
+   "ID": {
+    "level": "official",
+    "amount": 50000,
+    "currency": "IDR",
+    "year": "1447 / 2026",
+    "body": {
+     "ar": "BAZNAS (هيئة الزكاة الوطنية)",
+     "en": "BAZNAS (National Zakat Agency)"
+    },
+    "url": "https://rri.co.id/voice-of-indonesia/national/2161128/baznas-sets-2026-national-zakat-fitrah-at-idr-50-000-per-person"
+   },
+   "MY": {
+    "level": "official",
+    "amount": 8,
+    "currency": "MYR",
+    "year": "1447 / 2026",
+    "body": {
+     "ar": "المجلس الإسلامي للأقاليم الاتحادية (MAIWP)",
+     "en": "Federal Territories Islamic Council (MAIWP)"
+    },
+    "url": "https://berita.rtm.gov.my/?p=437858",
+    "minimum": true
+   },
+   "SG": {
+    "level": "official",
+    "amount": 5,
+    "currency": "SGD",
+    "year": "1447 / 2026",
+    "body": {
+     "ar": "المجلس الإسلامي السنغافوري (MUIS)",
+     "en": "Islamic Religious Council of Singapore (MUIS)"
+    },
+    "url": "https://www.muis.gov.sg/resources/media-releases/muis-removes-compounded-fidyah-requirement-and-announces-zakat-fitrah-rates-for-ramadan-2026-1447h/",
+    "minimum": true
+   },
+   "BD": {
+    "level": "official",
+    "amount": 110,
+    "currency": "BDT",
+    "year": "1447 / 2026",
+    "body": {
+     "ar": "المؤسسة الإسلامية في بنغلاديش",
+     "en": "Islamic Foundation Bangladesh"
+    },
+    "url": "https://en.prothomalo.com/bangladesh/xp3b2452st",
+    "minimum": true
+   },
+   "IR": {
+    "level": "official",
+    "amount": 2000000,
+    "currency": "IRR",
+    "year": "1447 / 2026",
+    "body": {
+     "ar": "مكتب المرشد – قسم الاستفتاء",
+     "en": "Office of the Leader, Istifta department"
+    },
+    "url": "https://aftabnews.ir/fa/news/1043285"
+   },
+   "AF": {
+    "level": "official",
+    "amount": 62,
+    "currency": "AFN",
+    "year": "1447 / 2026",
+    "body": {
+     "ar": "وزارة الحج والإرشاد",
+     "en": "Ministry of Hajj and Religious Affairs"
+    },
+    "url": "https://pajhwok.com/?p=716816",
+    "minimum": true
+   },
+   "FR": {
+    "level": "official",
+    "amount": 9,
+    "currency": "EUR",
+    "year": "1447 / 2026",
+    "body": {
+     "ar": "المجلس الفرنسي للديانة الإسلامية (CFCM)",
+     "en": "French Council of the Muslim Faith (CFCM)"
+    },
+    "url": "https://www.bladi.net/montant-zakat-france-cfcm,119959.html"
+   },
+   "AU": {
+    "level": "official",
+    "amount": 20,
+    "currency": "AUD",
+    "year": "1447 / 2026",
+    "body": {
+     "ar": "مجلس الأئمة الوطني الأسترالي (ANIC)",
+     "en": "Australian National Imams Council (ANIC)"
+    },
+    "url": "https://anic.org.au/zakat-al-maal-and-zakat-al-fitr-1447h-i-2026/"
+   },
+   "GB": {
+    "level": "local",
+    "amount": 5,
+    "currency": "GBP",
+    "year": "2026",
+    "body": {
+     "ar": "Human Appeal (جمعية خيرية بريطانية)",
+     "en": "Human Appeal (UK charity)"
+    },
+    "url": "https://humanappeal.org.uk/appeals/zakat-al-fitr"
+   },
+   "CA": {
+    "level": "local",
+    "amount": 10,
+    "currency": "CAD",
+    "year": "2026",
+    "body": {
+     "ar": "الرابطة الإسلامية في كندا (MAC)",
+     "en": "Muslim Association of Canada (MAC)"
+    },
+    "url": "https://canadahelps.org/en/charities/muslim-association-of-canada/campaign/ramadan-zakat-al-fitr"
+   },
+   "ZA": {
+    "level": "local",
+    "amount": 31,
+    "currency": "ZAR",
+    "year": "2026",
+    "body": {
+     "ar": "جمعية العلماء ومجلس القضاء الإسلامي (عن الإغاثة الإسلامية)",
+     "en": "Jamiatul Ulama SA and Muslim Judicial Council (via Islamic Relief SA)"
+    },
+    "url": "https://islamic-relief.org.za/zakat-al-fitr/",
+    "minimum": true
    }
   }
  }
