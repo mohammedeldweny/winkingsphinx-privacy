@@ -9,5 +9,6 @@ Static pages served by GitHub Pages (branch `main`, folder `/`).
 - Who's Faking?: `/whos-faking.html` (linked from the app) and `/whos-faking/`, English and Arabic on one page
 - Meshwar: `/meshwar.html` (linked from the stores) and `/meshwar/`, English and Arabic on one page
 - Home Zombies: `/home-zombies.html` (linked from the stores) and `/home-zombies/`, English and Arabic on one page
+- The Human Blueprint: `/human-blueprint.html` (linked from the stores) and `/human-blueprint/`, English and Arabic on one page
 
 Add a folder per game/app.
